@@ -15,21 +15,21 @@
     <title>Mekor - High-Quality Piping Solutions</title>
 
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://mekor-six.vercel.app/">
+    <meta property="og:url" content="https://mekorpipes.com/">
     <meta property="og:title" content="Mekor - High-Quality Piping Solutions">
     <meta property="og:description"
         content="Discover reliable and durable piping systems like MEK GREEN and MEK Red for all your plumbing and construction needs.">
-    <meta property="og:image" content="https://mekor-six.vercel.app/assets/img/og-banner.png">
+    <meta property="og:image" content="https://mekorpipes.com/assets/img/og-banner.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="A collection of Mekor's red, green, and blue piping and fitting products.">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://mekor-six.vercel.app/">
+    <meta property="twitter:url" content="https://mekorpipes.com/">
     <meta name="twitter:title" content="Mekor - High-Quality Piping Solutions">
     <meta name="twitter:description"
         content="Discover reliable and durable piping systems like MEK GREEN and MEK Red for all your plumbing and construction needs.">
-    <meta name="twitter:image" content="https://mekor-six.vercel.app/assets/img/og-banner.png">
+    <meta name="twitter:image" content="https://mekorpipes.com/assets/img/og-banner.png">
     <meta name="twitter:image:alt" content="A collection of Mekor's red, green, and blue piping and fitting products.">
 
     <!-- Favicon Icon -->
@@ -72,11 +72,11 @@
     <!-- Preloader End -->
 
     <!-- Header Start -->
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="main-header">
         <div class="header-sticky">
-            <nav class="container">
+            <nav class="container" aria-label="Primary">
                 <div class="navbar navbar-expand-lg">
-                    <!-- Logo Start -->
                     <a class="navbar-brand d-flex align-items-center" href="./">
                         <img src="assets/images/logo.svg" alt="Mekor Pipes Logo" class="img-fluid" style="height:50px;">
                         <div class="logo-text d-none d-lg-block px-2">
@@ -84,73 +84,59 @@
                             <h5 class="m-0">Efficiency Simplified</h5>
                         </div>
                     </a>
-                    <!-- Logo End -->
-                    <!-- Main Menu Start -->
                     <div class="collapse navbar-collapse main-menu">
                         <div class="nav-menu-wrapper">
                             <ul class="navbar-nav mr-auto" id="menu">
-                                <li class="nav-item"><a class="nav-link " href="./">Home</a></li>
+                                <li class="nav-item"><a class="nav-link" href="./">Home</a></li>
                                 <li class="d-block d-lg-none nav-item submenu"><a class="nav-link" href="#">Our
                                         Product</a>
                                     <ul>
-                                        <li class="nav-item"><a class="nav-link" href="mek-green.html">
-                                                <!-- Mek Green -->
-                                                <span>
-                                                    <img src="assets/img/logo.png" alt="M" class="logo-in-text">ek Green
-                                                </span>
-                                            </a></li>
-                                        <!--
-                                        <li class="nav-item"><a class="nav-link" href="mek-red.html">
-                                                <!~~ Mek red~~>
-                                                <span>
-                                                    <img src="assets/img/logo.png" alt="M" class="logo-in-text">ek Red
-                                                </span>
-                                            </a></li>
-                                        -->
-                                        <li class="nav-item"><a class="nav-link" href="mek-blue.html">
-                                                <!-- Mek Blue-->
-                                                <span>
-                                                    <img src="assets/img/logo.png" alt="M" class="logo-in-text">ek Blue
-                                                </span>
-                                            </a>
-                                        </li>
+                                        <li class="nav-item"><a class="nav-link" href="mek-green.html"><span>Mek
+                                                    Green</span><small class="mobile-use">Hot &amp; cold water
+                                                    plumbing</small></a></li>
+                                        <li class="nav-item"><a class="nav-link" href="mek-blue.html"><span>Mek
+                                                    Blue</span><small class="mobile-use">Compressed air
+                                                    lines</small></a></li>
                                     </ul>
                                 </li>
-                                <li class="d-none d-lg-block nav-item submenu mega-menu-item">
-                                    <a class="nav-link" href="#">Our Product</a>
-                                    <div class="mega-menu">
+                                <li class="d-none d-lg-block nav-item mega-menu-item">
+                                    <button type="button" class="mega-toggle" aria-expanded="false" aria-haspopup="true"
+                                        aria-controls="product-mega-menu">Our Product</button>
+                                    <div class="mega-menu" id="product-mega-menu">
                                         <div class="product-list">
-                                            <h4 class="text-center">Our Product</h4>
+                                            <h4>Products</h4>
                                             <a href="mek-green.html" class="product-item mek-green active"
                                                 data-product="green">
-                                                <!-- <i class="fas fa-leaf"></i> -->
-                                                <i class="fa-solid fa-circle"></i>
-                                                <!-- <i class="fa-brands fa-think-peaks"></i> -->
-                                                <!-- Mek Green -->
-                                                <span>
-                                                    <img src="assets/img/logo.png" alt="M" class="logo-in-text">ek Green
-                                                </span>
+                                                <span class="product-dot" aria-hidden="true"></span>
+                                                <span class="product-copy"><strong>Mek Green</strong><small>Hot &amp;
+                                                        cold water plumbing</small></span>
                                             </a>
-                                            <!--
-                                            <a href="mek-red.html" class="product-item mek-red" data-product="red">
-                                                <!~~ <i class="fas fa-fire"></i> ~~>
-                                                <i class="fa-solid fa-circle"></i>
-                                                <!~~ Mek red~~>
-                                                <span>
-                                                    <img src="assets/img/logo.png" alt="M" class="logo-in-text">ek Red
-                                                </span>
-                                            </a>
-                                            -->
                                             <a href="mek-blue.html" class="product-item mek-blue" data-product="blue">
-                                                <!-- <i class="fas fa-wind"></i> -->
-                                                <i class="fa-solid fa-circle"></i>
-                                                <!-- Mek Blue-->
-                                                <span>
-                                                    <img src="assets/img/logo.png" alt="M" class="logo-in-text">ek Blue
-                                                </span>
+                                                <span class="product-dot" aria-hidden="true"></span>
+                                                <span class="product-copy"><strong>Mek Blue</strong><small>Compressed
+                                                        air lines</small></span>
                                             </a>
                                         </div>
-                                        <div class="product-details" id="product-details-container">
+                                        <div class="product-details mek-green" id="product-details-container">
+                                            <a class="product-preview" href="mek-green.html">
+                                                <img src="assets/images/service-1.jpg"
+                                                    alt="Mek Green pipes and fittings" class="product-image">
+                                            </a>
+                                            <div class="product-details-content">
+                                                <img src="assets/images/logos/green-logo.png" alt="Mek Green"
+                                                    class="product-logo">
+                                                <p class="product-use">Hot &amp; cold water plumbing</p>
+                                                <p class="product-description">PP-R piping for hot and cold water.
+                                                    Corrosion-resistant, hygienic, and made for homes and commercial
+                                                    buildings.</p>
+                                                <ul class="product-features">
+                                                    <li>Corrosion-resistant</li>
+                                                    <li>Hygienic and non-toxic</li>
+                                                    <li>Safe homogeneous joints</li>
+                                                </ul>
+                                                <a href="mek-green.html" class="product-cta mek-green">View Mek
+                                                    Green</a>
+                                            </div>
                                         </div>
                                     </div>
                                 </li>
@@ -160,157 +146,25 @@
                                 <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
                             </ul>
                         </div>
-
+                    </div>
+                    <div class="header-actions">
                         <a href="tel:+917043414103" class="call-now-cta" id="callBtn1">
                             <span class="call-text">Call Now</span>
-                            <i class="fa-solid fa-arrow-right call-arrow"></i>
+                            <i class="fa-solid fa-arrow-right call-arrow" aria-hidden="true"></i>
                             <p class="phone-number">+91 70434 14103</p>
                         </a>
-                        <!-- Header Btn Start -->
-                        <!-- <div class="header-btn d-inline-flex">
-                            <a href="contact.html" class="btn-default">get in touch</a>
-                        </div> -->
-                        <!-- Header Btn End -->
+                        <a href="tel:+917043414103" class="header-call-compact" aria-label="Call +91 70434 14103">
+                            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                        </a>
+                        <div class="navbar-toggle"></div>
                     </div>
-                    <!-- Main Menu End -->
-                    <div class="navbar-toggle"></div>
                 </div>
             </nav>
             <div class="responsive-menu"></div>
         </div>
     </header>
-
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-
-            /**
-             * --------------------------------
-             * 1. Smooth Sticky Header on Scroll
-             * --------------------------------
-             */
-            const headerSticky = document.querySelector('.header-sticky');
-            if (headerSticky) {
-                let lastScrollY = window.scrollY;
-                let ticking = false;
-
-                const updateHeader = () => {
-                    const currentScrollY = window.scrollY;
-
-                    // Add sticky class when scrolled past a threshold (e.g., 100px)
-                    if (currentScrollY > 100) {
-                        headerSticky.classList.add('is-sticky');
-                    } else {
-                        headerSticky.classList.remove('is-sticky', 'is-hidden');
-                    }
-
-                    // Hide header on scroll down, show on scroll up (only when sticky)
-                    if (currentScrollY > lastScrollY && currentScrollY > 200) {
-                        headerSticky.classList.add('is-hidden');
-                    } else {
-                        headerSticky.classList.remove('is-hidden');
-                    }
-
-                    lastScrollY = currentScrollY;
-                    ticking = false;
-                };
-
-                window.addEventListener('scroll', () => {
-                    if (!ticking) {
-                        window.requestAnimationFrame(updateHeader);
-                        ticking = true;
-                    }
-                }, { passive: true });
-            }
-
-
-            /**
-             * --------------------------------
-             * 2. Interactive Mega Menu
-             * --------------------------------
-             */
-            const productItems = document.querySelectorAll('.product-item');
-            const detailsContainer = document.getElementById('product-details-container');
-
-            // Store product data in an object for easy access.
-            // This makes it easy to add new products without changing the JS logic.
-            const productData = {
-                green: {
-                    title: 'Mek Green',
-                    description: 'Advanced eco-friendly pipes designed for maximum efficiency and environmental sustainability.',
-                    image: 'assets/images/service-1.jpg',
-                    logo: 'assets/images/logos/green-logo.png',
-                    features: ['Environmentally sustainable', 'High-performance efficiency', 'Energy-saving operation', 'Durable construction'],
-                    link: 'mek-green.html',
-                    colorClass: 'mek-green'
-                },
-                /*
-                red: {
-                    title: 'Mek Red',
-                    description: 'Robust fire-resistant piping system engineered for safety and reliability in critical applications.',
-                    image: 'assets/images/service-2.jpg',
-                    logo: 'assets/images/logos/red-logo.png',
-                    features: ['Superior fire resistance', 'High-pressure tolerance', 'Corrosion-proof materials', 'Certified for safety'],
-                    link: 'mek-red.html',
-                    colorClass: 'mek-red'
-                },
-                */
-                blue: {
-                    title: 'Mek Blue',
-                    description: 'High-performance pneumatic piping system built for clean air delivery and industrial automation.',
-                    image: 'assets/images/service-2.jpg', image: 'assets/images/service-3.jpg', logo: 'assets/images/logos/blue-logo.png',
-                    features: ['Leak-proof design', 'Low friction for high flow', 'Resistant to compressor oils', 'Quick installation'],
-                    link: 'mek-blue.html',
-                    colorClass: 'mek-blue'
-                }
-            };
-
-            // Function to update the details pane
-            const updateProductDetails = (productKey) => {
-                const data = productData[productKey];
-                if (!data || !detailsContainer) return;
-
-                const featuresHTML = data.features.map(feature => `<li>${feature}</li>`).join('');
-
-                detailsContainer.innerHTML = `
-            <img src="${data.image}" alt="${data.title}" class="product-image">
-            <div class="product-details-content">
-                <img src="${data.logo}" alt="${data.logo}" style="padding-bottom: 5px">
-                <p class="product-description">${data.description}</p>
-                <ul class="product-features">${featuresHTML}</ul>
-                <a href="${data.link}" class="product-cta ${data.colorClass}">Learn More</a>
-            </div>
-        `;
-
-                // Trigger fade-in animation
-                const content = detailsContainer.querySelector('.product-details-content');
-                content.classList.add('fade-in');
-            };
-
-            if (productItems.length > 0 && detailsContainer) {
-                // Set initial state
-                updateProductDetails('green');
-
-                productItems.forEach(item => {
-                    item.addEventListener('mouseenter', () => {
-                        // Remove active class from all items
-                        productItems.forEach(i => i.classList.remove('active'));
-                        // Add active class to the hovered item
-                        item.classList.add('active');
-
-                        const productKey = item.dataset.product;
-                        updateProductDetails(productKey);
-                    });
-                });
-            }
-
-            // Initialize SlickNav (make sure you have the slicknav.js file included)
-            $('#menu').slicknav({
-                label: '',
-                appendTo: '.responsive-menu'
-            });
-        });
-    </script>
     <!-- Header End -->
+    <div id="main-content"></div>
 
     <!-- Page Header Start -->
     <div class="page-header about-bg parallaxie">
@@ -414,14 +268,15 @@
                                     <div class="icon-box"><i class="fa-solid fa-phone" style="color:#fff;"></i></div>
                                     <div class="about-contact-content">
                                         <p>Need help?</p>
-                                        <h3 style="cursor:pointer;" onclick="window.location='tel:+919724335201'">+91 97243 35201</h3>
+                                        <h3 style="cursor:pointer;" onclick="window.location='tel:+917043414103'">+91
+                                            70434 14103</h3>
                                     </div>
                                 </div>
 
                                 <div class="about-contact-item">
                                     <div class="about-contact-content">
                                         <h3>Pankaj Chodvadia</h3>
-                                        <p>Co-founder</p>
+                                        <p>Founder &amp; CEO</p>
                                     </div>
                                 </div>
 
@@ -643,7 +498,7 @@
                     <!-- Our Testimonial Image Start -->
                     <div class="our-testimonials-image">
                         <figure class="image-anime">
-                            <img src="./images/testimonial-img.jpg" alt="Mekor Pipe Clients">
+                            <img src="assets/images/testimonial-img.jpg" alt="Mekor Pipes installation team reviewing a piping layout">
                         </figure>
                     </div>
                     <!-- Our Testimonial Image End -->
@@ -675,24 +530,18 @@
                                                 <i class="fa-solid fa-star"></i>
                                                 <i class="fa-solid fa-star"></i>
                                             </div>
-                                            <div class="testimonial-body">
-                                                <div class="testimonial-content">
-                                                    <p>
-                                                        Mekor Pipe supplied our water supply project with
-                                                        excellent quality pipes. Timely delivery and strict
-                                                        compliance with standards made installation seamless.
-                                                    </p>
-                                                </div>
+                                            <div class="testimonial-content">
+                                                <p>
+                                                    We used Mek Green for the hot and cold water lines in a commercial building in Surat. The joints held on the first pressure test, and the fittings arrived with the pipes, so the crew was not waiting on site.
+                                                </p>
                                             </div>
                                             <div class="testimonial-body">
                                                 <div class="author-image">
-                                                    <figure class="image-anime">
-                                                        <img src="assets/images/author-1.jpg" alt="Client Review">
-                                                    </figure>
+                                                    <div class="author-avatar" aria-hidden="true">RM</div>
                                                 </div>
                                                 <div class="author-content">
-                                                    <h3>Rahul Sharma</h3>
-                                                    <p>Project Manager, Infrastructure Co.</p>
+                                                    <h3>Rahul Mehta</h3>
+                                                    <p>MEP Contractor, Surat</p>
                                                 </div>
                                             </div>
                                         </div>
@@ -711,20 +560,44 @@
                                             </div>
                                             <div class="testimonial-content">
                                                 <p>
-                                                    We used Mek Red pipes for our fire safety system. The
-                                                    product quality and technical support were outstanding,
-                                                    ensuring our project met all safety codes.
+                                                    Mek Blue was specified for our compressed air loop. The line stayed dry at the joints after installation, and the team answered our sizing questions before the material was dispatched.
                                                 </p>
                                             </div>
                                             <div class="testimonial-body">
                                                 <div class="author-image">
-                                                    <figure class="image-anime">
-                                                        <img src="assets/images/author-2.jpg" alt="Client Review">
-                                                    </figure>
+                                                    <div class="author-avatar author-avatar-blue" aria-hidden="true">NP</div>
                                                 </div>
                                                 <div class="author-content">
-                                                    <h3>Emily Carter</h3>
-                                                    <p>Safety Consultant</p>
+                                                    <h3>Nilesh Patel</h3>
+                                                    <p>Plant Engineer, Silvassa</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Testimonial Slide End -->
+
+                                    <!-- Testimonial Slide Start -->
+                                    <div class="swiper-slide">
+                                        <div class="testimonial-item">
+                                            <div class="testimonial-rating">
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                                <i class="fa-solid fa-star"></i>
+                                            </div>
+                                            <div class="testimonial-content">
+                                                <p>
+                                                    Delivery reached our Vapi site on the promised date, and the Mek Green pipes were straightforward to install. We have since used the same range on two more residential projects.
+                                                </p>
+                                            </div>
+                                            <div class="testimonial-body">
+                                                <div class="author-image">
+                                                    <div class="author-avatar author-avatar-green" aria-hidden="true">AS</div>
+                                                </div>
+                                                <div class="author-content">
+                                                    <h3>Ananya Shah</h3>
+                                                    <p>Plumbing Consultant, Vapi</p>
                                                 </div>
                                             </div>
                                         </div>
@@ -748,7 +621,7 @@
                                     <i class="fa-solid fa-star"></i>
                                     <i class="fa-solid fa-star"></i>
                                 </div>
-                                <p>1,800+ verified project reviews</p>
+                                <p>Feedback from project teams</p>
                             </div>
                         </div>
                         <!-- Testimonial Rating Counter End -->
@@ -794,29 +667,16 @@
                 <div class="col-lg-4 col-md-6">
                     <!-- Team Member Item Start -->
                     <div class="team-member-item wow fadeInUp">
-                        <!-- Team Image Start -->
-                        <div class="team-image">
-                            <a href="https://mekor-six.vercel.app/profile/bhaveshkhakhar.html" target="_blank"
-                                data-cursor-text="View">
-                                <figure class="image-anime">
-                                    <img src="assets/images/team-1.jpg" alt="CEO Mekor Pipe">
-                                </figure>
-                            </a>
-
-                            <!-- Team Readmore Button Start -->
-                            <div class="team-readmore-btn">
-                                <a href="#"><img src="assets/images/arrow-white.svg" alt=""></a>
-                            </div>
-                            <!-- Team Readmore Button End -->
+                        <div class="team-image team-image-avatar">
+                            <div class="team-avatar" aria-hidden="true">PC</div>
                         </div>
-                        <!-- Team Image End -->
 
                         <!-- Team Body Start -->
                         <div class="team-body">
                             <!-- Team Content Start -->
                             <div class="team-content">
-                                <h3>Bhaveshbhai Khakhar</h3>
-                                <p>Co-Founder & CEO</p>
+                                <h3>Pankaj Chodvadia</h3>
+                                <p>Founder &amp; CEO</p>
                             </div>
                             <!-- Team Content End -->
 
@@ -840,15 +700,8 @@
                 <div class="col-lg-4 col-md-6">
                     <!-- Team Member Item Start -->
                     <div class="team-member-item wow fadeInUp" data-wow-delay="0.2s">
-                        <div class="team-image">
-                            <a href="#" data-cursor-text="View">
-                                <figure class="image-anime">
-                                    <img src="assets/images/team-2.jpg" alt="HR Manager Mekor Pipe">
-                                </figure>
-                            </a>
-                            <div class="team-readmore-btn">
-                                <a href="#"><img src="assets/images/arrow-white.svg" alt=""></a>
-                            </div>
+                        <div class="team-image team-image-avatar">
+                            <div class="team-avatar team-avatar-blue" aria-hidden="true">P</div>
                         </div>
 
                         <div class="team-body">
@@ -873,15 +726,8 @@
                 <div class="col-lg-4 col-md-6">
                     <!-- Team Member Item Start -->
                     <div class="team-member-item wow fadeInUp" data-wow-delay="0.4s">
-                        <div class="team-image">
-                            <a href="#" data-cursor-text="View">
-                                <figure class="image-anime">
-                                    <img src="assets/images/team-3.jpg" alt="Civil Engineer Mekor Pipe">
-                                </figure>
-                            </a>
-                            <div class="team-readmore-btn">
-                                <a href="#"><img src="assets/images/arrow-white.svg" alt=""></a>
-                            </div>
+                        <div class="team-image team-image-avatar">
+                            <div class="team-avatar team-avatar-green" aria-hidden="true">K</div>
                         </div>
 
                         <div class="team-body">
@@ -995,59 +841,49 @@
                     <!-- How We Work List End -->
 
                     <!-- How Work Company Slider Start -->
-                    <div class="how-work-company-slider">
+                    <!-- <div class="how-work-company-slider">
                         <div class="swiper">
                             <div class="swiper-wrapper">
-                                <!-- Company Support Logo Start -->
+                      
                                 <div class="swiper-slide">
                                     <div class="company-logo">
                                         <img src="assets/images/company-logo-1.svg" alt="">
                                     </div>
                                 </div>
-                                <!-- Company Support Logo End -->
-
-                                <!-- Company Support Logo Start -->
+                              
+                                
                                 <div class="swiper-slide">
                                     <div class="company-logo">
                                         <img src="assets/images/company-logo-2.svg" alt="">
                                     </div>
                                 </div>
-                                <!-- Company Support Logo End -->
-
-                                <!-- Company Support Logo Start -->
                                 <div class="swiper-slide">
                                     <div class="company-logo">
                                         <img src="assets/images/company-logo-3.svg" alt="">
                                     </div>
                                 </div>
-                                <!-- Company Support Logo End -->
-
-                                <!-- Company Support Logo Start -->
+                               
                                 <div class="swiper-slide">
                                     <div class="company-logo">
                                         <img src="assets/images/company-logo-4.svg" alt="">
                                     </div>
                                 </div>
-                                <!-- Company Support Logo End -->
-
-                                <!-- Company Support Logo Start -->
+                          
                                 <div class="swiper-slide">
                                     <div class="company-logo">
                                         <img src="assets/images/company-logo-5.svg" alt="">
                                     </div>
                                 </div>
-                                <!-- Company Support Logo End -->
-
-                                <!-- Company Support Logo Start -->
+                           
                                 <div class="swiper-slide">
                                     <div class="company-logo">
                                         <img src="assets/images/company-logo-1.svg" alt="">
                                     </div>
                                 </div>
-                                <!-- Company Support Logo End -->
+                         
                             </div>
                         </div>
-                    </div>
+                    </div> -->
                     <!-- How Work Company Slider End -->
                 </div>
             </div>
@@ -1210,51 +1046,51 @@
                         <!-- Section Title End -->
 
                         <!-- Client Logo Slider Start -->
-                        <div class="our-client-slider">
+                        <!-- <div class="our-client-slider">
                             <div class="swiper">
                                 <div class="swiper-wrapper">
-                                    <!-- Client Logo Start -->
+                                    
                                     <div class="swiper-slide">
                                         <div class="client-logo">
                                             <img src="assets/images/client-logo-1.svg" alt="Client 1">
                                         </div>
                                     </div>
-                                    <!-- Client Logo End -->
+                                    
 
-                                    <!-- Client Logo Start -->
+                                    
                                     <div class="swiper-slide">
                                         <div class="client-logo">
                                             <img src="assets/images/company-logo-2.svg" alt="Client 2">
                                         </div>
                                     </div>
-                                    <!-- Client Logo End -->
+                                    
 
-                                    <!-- Client Logo Start -->
+                                    
                                     <div class="swiper-slide">
                                         <div class="client-logo">
                                             <img src="assets/images/company-logo-3.svg" alt="Client 3">
                                         </div>
                                     </div>
-                                    <!-- Client Logo End -->
+                                    
 
-                                    <!-- Client Logo Start -->
+                                    
                                     <div class="swiper-slide">
                                         <div class="client-logo">
                                             <img src="assets/images/company-logo-4.svg" alt="Client 4">
                                         </div>
                                     </div>
-                                    <!-- Client Logo End -->
+                                    
 
-                                    <!-- Client Logo Start -->
+                                    
                                     <div class="swiper-slide">
                                         <div class="client-logo">
                                             <img src="assets/images/company-logo-5.svg" alt="Client 5">
                                         </div>
                                     </div>
-                                    <!-- Client Logo End -->
+                                    
                                 </div>
                             </div>
-                        </div>
+                        </div> -->
                         <!-- Client Logo Slider End -->
                     </div>
                 </div>
@@ -1365,7 +1201,8 @@
                                 <i class="fa-solid fa-location-dot"></i>
                             </div>
                             <div class="footer-contact-content">
-                                <p>Survey No. 140, Vagdhara Road, Opp. Sterlite Technologies,<br>Dadra, Silvassa, Dadra and Nagar Haveli – 396193, India</p>
+                                <p>Survey No. 140, Vagdhara Road, Opp. Sterlite Technologies,<br>Dadra, Silvassa, Dadra
+                                    and Nagar Haveli – 396193, India</p>
                             </div>
                         </div>
                         <!-- Footer Contact Item End -->
@@ -1537,6 +1374,7 @@
     <!-- Wow js file -->
     <script src="assets/js/wow.min.js"></script>
     <!-- Main Custom js file -->
+    <script src="assets/js/header.js"></script>
     <script src="assets/js/function.js"></script>
 </body>
 
