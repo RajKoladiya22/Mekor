@@ -5,7 +5,7 @@
     <!-- Meta -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 
     <meta name="description"
@@ -57,7 +57,7 @@
     <link href="assets/css/custom.css" rel="stylesheet" media="screen">
 </head>
 
-<body>
+<body class="page-mek-green">
 
     <!-- Preloader Start -->
     <div class="preloader">
@@ -157,17 +157,16 @@
                 <div class="col-lg-12">
                     <!-- Page Header Box Start -->
                     <div class="page-header-box">
-                        <h1 class="text-anime-style-2" data-cursor="-opaque">
-                            <!-- Mek Green -->
+                        <h1 class="text-anime-style-2" data-cursor="-opaque" aria-label="Mek Green">
                             <span>
-                                <img src="assets/img/logo.png" alt="M" class="logo-in-text">ek Green
-
+                                <img src="assets/img/logo.png" alt="" class="logo-in-text">ek Green
                             </span>
                         </h1>
-                        <nav class="wow fadeInUp">
+                        <nav class="wow fadeInUp" aria-label="Breadcrumb">
                             <ol class="breadcrumb">
                                 <li class="breadcrumb-item"><a href="./">home</a></li>
-                                <li class="breadcrumb-item active" aria-current="page">our products</li>
+                                <li class="breadcrumb-item"><a href="./">our products</a></li>
+                                <li class="breadcrumb-item active" aria-current="page">Mek Green</li>
                             </ol>
                         </nav>
                     </div>
@@ -177,10 +176,6 @@
         </div>
     </div>
     <!-- Page Header End -->
-
-    <div class="m-auto d-flex justify-content-center" style="padding-top: 10px;">
-        <img src="assets/images/logos/green-logo.png" alt="">
-    </div>
 
     <!-- Product Detail Section -->
     <section class="product-detail-section section-padding py-100">
@@ -204,28 +199,31 @@
                         <li><i class="fas fa-check-circle"></i> Smooth inner wall</li>
                         <li><i class="fas fa-check-circle"></i> Safe homogeneous connections</li>
                     </ul>
-                    <a href="#" class="btn-default btn-green">Download Brochure</a>
+                    <div class="product-actions">
+                        <a href="assets/pdf/Mekor.pdf" class="btn-default btn-green" download="Mekor.pdf">Download Brochure</a>
+                        <a href="contact.html" class="product-quote-link">Ask for a quote</a>
+                    </div>
                 </div>
             </div>
 
             <div class="product-tabs">
-                <div class="tab-navigation">
-                    <div class="tab-nav-item at-green active" data-tab="specifications">Specifications</div>
-                    <div class="tab-nav-item at-green" data-tab="fittings">Fittings</div>
-                    <div class="tab-nav-item at-green" data-tab="applications">Applications</div>
-                    <div class="tab-nav-item at-green" data-tab="types">Pipe Types</div>
-                    <div class="tab-nav-item at-green" data-tab="material">Material Details</div>
-                    <div class="tab-nav-item at-green" data-tab="system">Piping System</div>
-                    <div class="tab-nav-item at-green" data-tab="tech-data">Technical Data</div>
+                <div class="tab-navigation" role="tablist" aria-label="Mek Green product details">
+                    <button type="button" class="tab-nav-item at-green active" role="tab" id="tab-specifications" aria-controls="specifications" aria-selected="true" data-tab="specifications">Specifications</button>
+                    <button type="button" class="tab-nav-item at-green" role="tab" id="tab-fittings" aria-controls="fittings" aria-selected="false" tabindex="-1" data-tab="fittings">Fittings</button>
+                    <button type="button" class="tab-nav-item at-green" role="tab" id="tab-applications" aria-controls="applications" aria-selected="false" tabindex="-1" data-tab="applications">Applications</button>
+                    <button type="button" class="tab-nav-item at-green" role="tab" id="tab-types" aria-controls="types" aria-selected="false" tabindex="-1" data-tab="types">Pipe Types</button>
+                    <button type="button" class="tab-nav-item at-green" role="tab" id="tab-material" aria-controls="material" aria-selected="false" tabindex="-1" data-tab="material">Material Details</button>
+                    <button type="button" class="tab-nav-item at-green" role="tab" id="tab-system" aria-controls="system" aria-selected="false" tabindex="-1" data-tab="system">Piping System</button>
+                    <button type="button" class="tab-nav-item at-green" role="tab" id="tab-tech-data" aria-controls="tech-data" aria-selected="false" tabindex="-1" data-tab="tech-data">Technical Data</button>
                 </div>
 
-                <div id="specifications" class="tab-content active">
+                <div id="specifications" class="tab-content active" role="tabpanel" aria-labelledby="tab-specifications">
                     <h3>Standard PP-R Pipe Range Specifications</h3>
                     <p>Detailed dimensions and technical data for our Standard PP-R Pipes.</p>
 
                     <div class="d-flex flex-wrap align-items-center justify-content-between">
-                        <img src="assets/images/Table/Triple-Layer-green.png" alt="">
-                        <img src="assets/images/Table/Triple-Layer-2.png" alt="">
+                        <img src="assets/images/Table/Triple-Layer-green.png" alt="Cross-section of a triple-layer Mek Green pipe">
+                        <img src="assets/images/Table/Triple-Layer-2.png" alt="Pipe dimension diagram showing outer diameter, inner diameter, and wall thickness">
                     </div>
 
                     <div class="d-flex flex-wrap justify-content-between">
@@ -239,7 +237,7 @@
                                             <th rowspan="2">SIZE<br>(mm)</th>
                                             <th rowspan="2">Tolerance<br>Only +</th>
                                             <th rowspan="2">Ovality</th>
-                                            <th colspan="3" class="text-center">SDR-17.6/ PM-06</th>
+                                            <th colspan="3" class="text-center">SDR-17.5 / PN-06</th>
                                         </tr>
                                         <tr class="sub-header">
                                             <th>Min.W/T</th>
@@ -1060,7 +1058,7 @@
                     </div>
                 </div>
 
-                <div id="fittings" class="tab-content">
+                <div id="fittings" class="tab-content" role="tabpanel" aria-labelledby="tab-fittings" hidden>
                     <h2 class="text-center mb-4">Fittings Range</h2>
 
                     <p class="mb-2 fs-5">
@@ -4774,7 +4772,7 @@
 
                 </div>
 
-                <div id="applications" class="tab-content">
+                <div id="applications" class="tab-content" role="tabpanel" aria-labelledby="tab-applications" hidden>
                     <h3>Application Areas</h3>
                     <div class="info-grid grid-green">
                         <div>
@@ -4790,7 +4788,7 @@
                         <div>
                             <h4>Specific Uses</h4>
                             <ul class="advantages-list _green" style="grid-template-columns: 1fr;">
-                                <li><i class="fas fa-tint"></i> Portable water application</li>
+                                <li><i class="fas fa-tint"></i> Potable water application</li>
                                 <li><i class="fas fa-fire-extinguisher"></i> Fire protection</li>
                                 <li><i class="fas fa-solar-panel"></i> Solar energy systems</li>
                                 <li><i class="fas fa-swimming-pool"></i> Swimming pool technology</li>
@@ -4801,7 +4799,7 @@
                     </div>
                 </div>
 
-                <div id="types" class="tab-content types-green">
+                <div id="types" class="tab-content types-green" role="tabpanel" aria-labelledby="tab-types" hidden>
                     <h3>Range of MEKOR PP-R Pipes</h3>
 
                     <div class="type-description">
@@ -4812,7 +4810,7 @@
                                 <li>An outer layer of UV stabilising compound.</li>
                             </ul>
                         </div>
-                        <img src="assets/images/ppr/single-green.png">
+                        <img src="assets/images/ppr/single-green.png" alt="Single-layer Mek Green pipe">
                         <!-- <img src="https://placehold.co/400x200/EAF0EC/FFFFFF?text=Single-Layer+Pipe"
                             alt="Single-Layer Pipe Diagram"> -->
                     </div>
@@ -4852,7 +4850,7 @@
                     </div>
                 </div>
 
-                <div id="material" class="tab-content">
+                <div id="material" class="tab-content" role="tabpanel" aria-labelledby="tab-material" hidden>
                     <h3>About Plastics</h3>
                     <p>Plastics are polymers created by the chemical conversion of natural products or synthesized from
                         organic materials. The primary components are long chains of carbon (C) and hydrogen (H) known
@@ -4891,11 +4889,10 @@
                     <p>It is the total of all greenhouse gases emitted to the atmosphere during the entire lifetime
                         including the processes for extracting a product, refining, producing, using and disposing of
                         that product.</p>
-                    <img src="https://placehold.co/1200x500/EAF0EC/283132?text=Carbon+Footprint+Comparison+Chart"
-                        alt="Carbon Footprint Chart">
+                    <p>On site, the lighter pipe is easier to carry and needs less insulation than metal pipe, which lowers handling effort and heat loss.</p>
                 </div>
 
-                <div id="system" class="tab-content">
+                <div id="system" class="tab-content" role="tabpanel" aria-labelledby="tab-system" hidden>
                     <h3>PP-R Piping System</h3>
                     <p>PP-R Piping Systems is a lightweight piping system made of PP-R copolymer material, with high
                         mechanical strength and resistance to corrosion. It is made from the latest scientific formula
@@ -4936,7 +4933,7 @@
                     </ul>
                 </div>
 
-                <div id="tech-data" class="tab-content">
+                <div id="tech-data" class="tab-content" role="tabpanel" aria-labelledby="tab-tech-data" hidden>
                     <h3>Technical Data</h3>
                     <p><strong>Working Temperature:</strong> -5°C to 95°C or 23°F to 203°F</p>
                     <div class="info-grid grid-green">
@@ -4963,7 +4960,7 @@
                         <li><i class="fas fa-flask"></i> Chemical Resistant</li>
                         <li><i class="fas fa-tint"></i> Hot & Cold Water</li>
                         <li><i class="fas fa-home"></i> Residential Plumbing</li>
-                        <li><i class="fas fa-wind"></i> Air Supply</li>
+                        <li><i class="fas fa-tint"></i> Potable Water</li>
                     </ul>
 
                 </div>
@@ -4975,24 +4972,129 @@
 
     <script>
         document.addEventListener('DOMContentLoaded', function () {
-            const tabs = document.querySelectorAll('.tab-nav-item');
-            const tabContents = document.querySelectorAll('.tab-content');
+            const tabs = Array.from(document.querySelectorAll('.tab-nav-item'));
+            const tabContents = Array.from(document.querySelectorAll('.tab-content'));
+            const tabBar = document.querySelector('.tab-navigation');
 
-            tabs.forEach(tab => {
+            function headerOffset() {
+                const header = document.querySelector('.header-sticky');
+                return (header ? header.getBoundingClientRect().height : 80) + (tabBar ? tabBar.offsetHeight : 0) + 12;
+            }
+
+            function activateTab(target, updateHash) {
+                const tab = tabs.find(item => item.getAttribute('data-tab') === target);
+                if (!tab) return;
+
+                tabs.forEach(item => {
+                    const selected = item === tab;
+                    item.classList.toggle('active', selected);
+                    item.setAttribute('aria-selected', selected ? 'true' : 'false');
+                    item.tabIndex = selected ? 0 : -1;
+                });
+
+                tabContents.forEach(content => {
+                    const selected = content.id === target;
+                    content.classList.toggle('active', selected);
+                    content.hidden = !selected;
+                });
+
+                if (updateHash && history.replaceState) {
+                    history.replaceState(null, '', '#' + target);
+                }
+
+                tab.scrollIntoView({ inline: 'center', block: 'nearest' });
+            }
+
+            function scrollToTabs() {
+                const panel = document.querySelector('.tab-content.active') || tabBar;
+                if (!panel) return;
+                const header = document.querySelector('.header-sticky');
+                const headerH = header ? Math.max(header.getBoundingClientRect().height, 72) : 80;
+                const tabsH = tabBar ? tabBar.offsetHeight : 0;
+                const top = panel.getBoundingClientRect().top + window.scrollY - headerH - tabsH - 16;
+                window.scrollTo(0, Math.max(top, 0));
+            }
+
+            tabs.forEach((tab, index) => {
                 tab.addEventListener('click', () => {
-                    const target = tab.getAttribute('data-tab');
+                    activateTab(tab.getAttribute('data-tab'), true);
+                    scrollToTabs();
+                });
 
-                    tabs.forEach(t => t.classList.remove('active'));
-                    tab.classList.add('active');
-
-                    tabContents.forEach(content => {
-                        content.classList.remove('active');
-                        if (content.id === target) {
-                            content.classList.add('active');
-                        }
-                    });
+                tab.addEventListener('keydown', event => {
+                    if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft' && event.key !== 'Home' && event.key !== 'End') return;
+                    event.preventDefault();
+                    let next = index;
+                    if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+                    if (event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
+                    if (event.key === 'Home') next = 0;
+                    if (event.key === 'End') next = tabs.length - 1;
+                    tabs[next].focus();
+                    activateTab(tabs[next].getAttribute('data-tab'), true);
+                    scrollToTabs();
                 });
             });
+
+            function slugify(text) {
+                return text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+            }
+
+            function addJumpList(panel, headings, label) {
+                if (!panel || !headings.length) return;
+                const nav = document.createElement('nav');
+                nav.className = 'section-jump';
+                nav.setAttribute('aria-label', label);
+                headings.forEach(heading => {
+                    if (!heading.id) heading.id = slugify(heading.textContent);
+                    const link = document.createElement('a');
+                    link.href = '#' + heading.id;
+                    link.textContent = heading.textContent.replace(/\.$/, '').trim();
+                    link.addEventListener('click', event => {
+                        event.preventDefault();
+                        const top = heading.getBoundingClientRect().top + window.scrollY - headerOffset();
+                        window.scrollTo({ top: Math.max(top, 0), behavior: 'smooth' });
+                    });
+                    nav.appendChild(link);
+                });
+                const intro = panel.querySelector('p');
+                const anchor = intro || panel.querySelector('h3, h2');
+                if (anchor) anchor.insertAdjacentElement('afterend', nav);
+                else panel.prepend(nav);
+            }
+
+            addJumpList(
+                document.getElementById('specifications'),
+                Array.from(document.querySelectorAll('#specifications h4')),
+                'Pipe pressure classes'
+            );
+            addJumpList(
+                document.getElementById('fittings'),
+                Array.from(document.querySelectorAll('#fittings h4')),
+                'Fitting types'
+            );
+
+            document.querySelectorAll('#fittings img').forEach(img => {
+                if (img.getAttribute('alt')) return;
+                const block = img.closest('.py-5') || img.parentElement;
+                const heading = block && block.querySelector('h4');
+                img.alt = heading ? heading.textContent.replace(/\.$/, '').trim() + ' diagram' : 'Mek Green fitting diagram';
+            });
+
+            document.querySelectorAll('.table-responsive').forEach(wrap => {
+                const update = () => {
+                    wrap.classList.toggle('is-scrollable', wrap.scrollWidth > wrap.clientWidth + 4);
+                };
+                update();
+                wrap.addEventListener('scroll', update, { passive: true });
+                window.addEventListener('resize', update);
+            });
+
+            const hash = location.hash.replace('#', '');
+            if (tabs.some(tab => tab.getAttribute('data-tab') === hash)) {
+                activateTab(hash, false);
+                window.setTimeout(scrollToTabs, 120);
+                window.setTimeout(scrollToTabs, 400);
+            }
         });
     </script>
 

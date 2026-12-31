@@ -294,6 +294,7 @@
 
     /* Contact form validation */
     var $contactform = $("#contactForm");
+    if ($contactform.length && !$contactform.is("[data-custom-submit]")) {
     $contactform.validator({
         focus: false
     }).on("submit", function(event) {
@@ -302,6 +303,7 @@
             submitForm();
         }
     });
+    }
 
     function submitForm() {
         /* Ajax call to submit form */
