@@ -7124,3 +7124,147 @@ body.mobile-nav-open {
         padding-bottom: 56px;
     }
 }
+
+/* Homepage */
+.page-home .hero-btn {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.page-home .hero-content .btn-default,
+.page-home .hero-content .btn-default.btn-highlighted {
+    margin: 0;
+}
+
+.page-home .hero-btn .btn-default {
+    min-height: 48px;
+}
+
+.page-home .about-contact-content a {
+    color: inherit;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+}
+
+.page-home .about-contact-content a:hover {
+    color: var(--brand-blue);
+}
+
+.page-home .about-contact-content a:focus-visible,
+.page-home .service-btn a:focus-visible,
+.page-home .hero-btn a:focus-visible,
+.page-home .footer-contact-content a:focus-visible {
+    outline: 2px solid var(--brand-blue);
+    outline-offset: 3px;
+}
+
+.page-home .service-content img {
+    display: block;
+    max-width: 150px;
+    height: auto;
+    margin-bottom: 12px;
+}
+
+.page-home .service-image img {
+    aspect-ratio: 4 / 3;
+}
+
+.page-home .service-btn a {
+    min-width: 48px;
+    min-height: 48px;
+}
+
+.page-home .project-item {
+    margin-bottom: 30px;
+}
+
+.page-home .project-featured-image figure::before {
+    display: none;
+}
+
+.page-home .project-featured-image {
+    overflow: hidden;
+}
+
+.page-home .project-featured-image img {
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: center top;
+    transform: scale(1.46);
+    transform-origin: top center;
+}
+
+.page-home .project-content {
+    position: static;
+    padding: 16px 4px 0;
+}
+
+.page-home .project-content h3,
+.page-home .project-content h2 {
+    color: var(--primary-color);
+}
+
+.page-home .project-content h2 {
+    margin: 0;
+}
+
+.page-home .our-project {
+    padding-top: 80px;
+}
+
+.page-home .footer-contact-content a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.page-home .footer-contact-content a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+    .page-home .hero-btn .btn-default {
+        width: 100%;
+        justify-content: center;
+        margin-right: 0;
+    }
+
+    .page-home .hero-content .section-title p {
+        font-size: 16px;
+    }
+
+    .page-home .service-image img {
+        aspect-ratio: 4 / 3;
+    }
+
+    .page-home .our-project,
+    .page-home .our-services,
+    .page-home .why-choose-us,
+    .page-home .our-skill {
+        padding-top: 48px;
+        padding-bottom: 40px;
+    }
+
+    .page-home .project-content {
+        padding-top: 12px;
+    }
+
+    .page-home .main-footer {
+        padding-bottom: 96px;
+    }
+
+    .page-home .footer-social-links ul {
+        gap: 8px;
+    }
+
+    .page-home .footer-social-links a {
+        min-width: 44px;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
