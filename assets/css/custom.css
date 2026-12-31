@@ -6925,3 +6925,202 @@ body.mobile-nav-open {
         padding-top: 32px;
     }
 }
+
+/* About page */
+.page-about ul.about-us-content-list,
+.page-about .about-us-content-list ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.page-about ul.about-us-content-list li,
+.page-about .about-us-content-list ul li {
+    position: relative;
+    font-weight: 500;
+    color: var(--primary-color);
+    padding-left: 30px;
+    margin-bottom: 12px;
+    min-height: 28px;
+}
+
+.page-about ul.about-us-content-list li:last-child,
+.page-about .about-us-content-list ul li:last-child {
+    margin-bottom: 0;
+}
+
+.page-about ul.about-us-content-list li::before,
+.page-about .about-us-content-list ul li::before {
+    content: '\f058';
+    position: absolute;
+    font-family: 'Font Awesome 6 Free', 'FontAwesome';
+    font-size: 18px;
+    font-weight: 900;
+    line-height: normal;
+    color: var(--brand-blue);
+    top: 2px;
+    left: 0;
+}
+
+.page-about .about-us-content-list a,
+.page-about .accordion-body a {
+    color: var(--primary-color);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.page-about .about-us-content-list a:hover,
+.page-about .accordion-body a:hover {
+    color: var(--brand-blue);
+}
+
+.page-about .about-us-content-list a:focus-visible,
+.page-about .accordion-body a:focus-visible,
+.page-about .about-contact-content a:focus-visible,
+.page-about .about-call-link:focus-visible,
+.page-about .footer-contact-content a:focus-visible {
+    outline: 2px solid var(--brand-blue);
+    outline-offset: 3px;
+}
+
+.page-about .about-contact-content a {
+    color: inherit;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+}
+
+.page-about .about-contact-content a:hover {
+    color: var(--brand-blue);
+}
+
+.page-about .about-us-content-info_2 {
+    margin-top: 36px;
+}
+
+.page-about .about-us-content-list_2 h3 {
+    margin-bottom: 8px;
+}
+
+.page-about .about-us-content-list_2 p {
+    margin-bottom: 20px;
+}
+
+.page-about .about-us-content-list_2 ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px 20px;
+}
+
+.page-about .about-us-content-list_2 ul li {
+    position: relative;
+    font-weight: 500;
+    color: var(--primary-color);
+    padding-left: 30px;
+}
+
+.page-about .about-us-content-list_2 ul li::before {
+    content: '\f058';
+    position: absolute;
+    font-family: 'Font Awesome 6 Free', 'FontAwesome';
+    font-size: 18px;
+    font-weight: 900;
+    line-height: normal;
+    color: var(--brand-blue);
+    top: 2px;
+    left: 0;
+}
+
+.page-about .about-product-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.page-about .about-client-actions {
+    justify-content: center;
+}
+
+.page-about .about-product-links .btn-default {
+    min-height: 48px;
+}
+
+.page-about .about-call-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 8px;
+    color: var(--primary-color);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.page-about .about-call-link:hover {
+    color: var(--brand-blue);
+}
+
+.page-about .our-clients .section-title {
+    margin-bottom: 0;
+}
+
+.page-about .team-content {
+    margin-bottom: 8px;
+}
+
+.page-about .footer-contact-content a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.page-about .footer-contact-content a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 991px) {
+    .page-about .about-us-content-list_2 ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .page-about .about-us {
+        padding-top: 40px;
+    }
+
+    .page-about .about-us-content-list_2 ul {
+        grid-template-columns: 1fr;
+    }
+
+    .page-about .about-product-links .btn-default,
+    .page-about .about-call-link {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .page-about .about-client-actions {
+        padding-bottom: 72px;
+    }
+
+    .page-about .best-selling {
+        padding: 30px 0 60px;
+    }
+
+    .page-about .best-selling-content-img {
+        margin-bottom: 28px;
+    }
+
+    .page-about .vision-mission,
+    .page-about .our-team,
+    .page-about .our-faqs,
+    .page-about .our-clients {
+        padding-top: 56px;
+        padding-bottom: 56px;
+    }
+}
